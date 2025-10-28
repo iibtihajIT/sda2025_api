@@ -66,7 +66,7 @@
                 <configuration>
 
                     <suiteXmlFiles>
-                        <suiteXmlFile>booker_crud.xml</suiteXmlFile>
+                        <suiteXmlFile>regression_suite.xml</suiteXmlFile>
                     </suiteXmlFiles>
 
                 </configuration>

@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Users/Ondia/IdeaProjects/SDA_API_Project/src/test/java/tests">
+        <classes>
+            <class name="tests.C02_Assertion">
+                <methods>
+                    <include name="assertionTest"/>
+                </methods>
+            </class>
+            <class name="tests.C03_NegativeAssertion">
+                <methods>
+                    <include name="negativeAssertionTest"/>
+                </methods>
+            </class>
+            <class name="tests.C04_HamcrestMatchersBasics">
+                <methods>
+                    <include name="hamcrestMatchersBasicsTest"/>
+                </methods>
+            </class>
+            <class name="tests.C05_DataTypeValueValidation">
+                <methods>
+                    <include name="dataTypeValueValidationTest"/>
+                </methods>
+            </class>
+            <class name="tests.C06_HamcrestPractice">
+                <methods>
+                    <include name="hamcrestPracticeTest"/>
+                </methods>
+            </class>
+            <class name="tests.C07_QueryParameters">
+                <methods>
+                    <include name="queryParametersTest"/>
+                </methods>
+            </class>
+            <class name="tests.C08_RequestSpecification">
+                <methods>
+                    <include name="requestSpecificationTest"/>
+                </methods>
+            </class>
+            <class name="tests.C09_JPHGetRequest">
+                <methods>
+                    <include name="jPHGetRequestTest"/>
+                </methods>
+            </class>
+            <class name="tests.C10_JsonPath">
+                <methods>
+                    <include name="jsonPathTest"/>
+                </methods>
+            </class>
+            <class name="tests.C11_Groovy">
+                <methods>
+                    <include name="groovyTest"/>
+                </methods>
+            </class>
+            <class name="tests.C12_PostRequestString">
+                <methods>
+                    <include name="postRequestStringTest"/>
+                </methods>
+            </class>
+            <class name="tests.C13_PostRequestBookerString">
+                <methods>
+                    <include name="postRequestBookerStringTest"/>
+                </methods>
+            </class>
+            <class name="tests.C14_PostRequestMap">
+                <methods>
+                    <include name="postRequestStringTest"/>
+                </methods>
+            </class>
+            <class name="tests.C15_PutRequest">
+                <methods>
+                    <include name="putRequestTest"/>
+                </methods>
+            </class>
+            <class name="tests.C16_PatchRequest">
+                <methods>
+                    <include name="patchRequestTest"/>
+                </methods>
+            </class>
+            <class name="tests.C17_PostRequestNestedMap">
+                <methods>
+                    <include name="postRequestNestedMapTest"/>
+                </methods>
+            </class>
+            <class name="tests.C18_PojoPayload">
+                <methods>
+                    <include name="pojoPayloadTest"/>
+                </methods>
+            </class>
+            <class name="tests.C19_NestedPojo">
+                <methods>
+                    <include name="nestedPojoTest"/>
+                </methods>
+            </class>
+            <class name="tests.C20_PojoGetRequest">
+                <methods>
+                    <include name="pojoGetRequestTest"/>
+                </methods>
+            </class>
+            <class name="tests.C21_PojoList">
+                <methods>
+                    <include name="pojoListTest"/>
+                </methods>
+            </class>
+            <class name="tests.C22_CreateUserCL">
+                <methods>
+                    <include name="C22_CreateUserCLTest"/>
+                </methods>
+            </class>
+            <class name="tests.C23_ObjectMapper">
+                <methods>
+                    <include name="objectMapperTestMap"/>
+                    <include name="objectMapperTestPOJO"/>
+                </methods>
+            </class>
+            <class name="tests.C24_ObjectMapperUtils">
+                <methods>
+                    <include name="objectMapperTestMap"/>
+                    <include name="objectMapperTestPOJO"/>
+                </methods>
+            </class>
+            <class name="tests.C25_TestData">
+                <methods>
+                    <include name="objectMapperTestMap"/>
+                    <include name="objectMapperTestPOJO"/>
+                </methods>
+            </class>
+            <class name="tests.C26_ObjectMapperNestedPojo">
+                <methods>
+                    <include name="objectMapperNestedPojoTest"/>
+                </methods>
+            </class>
+            <class name="tests.C27_PojoGenerator">
+                <methods>
+                    <include name="pojoGeneratorTest"/>
+                </methods>
+            </class>
+            <class name="tests.C28_JsonNode">
+                <methods>
+                    <include name="jsonNodeTest"/>
+                    <include name="jsonNodeTestUtils"/>
+                </methods>
+            </class>
+            <class name="tests.C29_ObjectNode">
+                <methods>
+                    <include name="objectNodeTest"/>
+                    <include name="objectNodeUtilsTest"/>
+                </methods>
+            </class>
+            <class name="tests.C30_CreateUserCLJsonNode">
+                <methods>
+                    <include name="C22_CreateUserCLTest"/>
+                </methods>
+            </class>
+            <class name="tests.C31_JsonNodePatch">
+                <methods>
+                    <include name="patchRequestTest"/>
+                </methods>
+            </class>
+            <class name="tests.C32_FormatStringJson">
+                <methods>
+                    <include name="objectMapperNestedPojoTest"/>
+                </methods>
+            </class>
+            <class name="tests.C33_XmlMapper">
+                <methods>
+                    <include name="C33_XmlMapperTest"/>
+                </methods>
+            </class>
+            <class name="tests.C34_FormData">
+                <methods>
+                    <include name="formDataTest"/>
+                </methods>
+            </class>
+            <class name="tests.booker_crud.R01_GetBookingIds">
+                <methods>
+                    <include name="GetBookingIdsTest"/>
+                </methods>
+            </class>
+            <class name="tests.booker_crud.R02_CreateBooking">
+                <methods>
+                    <include name="createBookingTest"/>
+                </methods>
+            </class>
+            <class name="tests.booker_crud.R03_GetBooking">
+                <methods>
+                    <include name="getBookingTest"/>
+                </methods>
+            </class>
+            <class name="tests.booker_crud.R04_UpdateBooking">
+                <methods>
+                    <include name="R04_UpdateBookingTest"/>
+                </methods>
+            </class>
+            <class name="tests.booker_crud.R05_PartialUpdateBooking">
+                <methods>
+                    <include name="partialUpdateBookingTest"/>
+                </methods>
+            </class>
+            <class name="tests.booker_crud.R06_DeleteBooking">
+                <methods>
+                    <include name="R06_DeleteBookingTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
