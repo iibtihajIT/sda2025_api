@@ -9,7 +9,8 @@ import com.github.javafaker.Faker;
 import java.io.File;
 import java.io.IOException;
 
-public class ObjectMapperUtils {
+public class
+ObjectMapperUtils {
 
     //Reusable method to convert string json to java object
     public static <T> T convertJsonToJava(String json, Class<T> cls) {//Generic Method
